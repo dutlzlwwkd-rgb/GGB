@@ -1,0 +1,11 @@
+{
+  "name": "family-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "우리집 가계부",
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11"
+  }
+}
